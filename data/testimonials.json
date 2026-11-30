@@ -1,7 +1,7 @@
 {
   "config": {
     "version": "2.3",
-    "description": "FAM testimonials — supports type: quote, type: image and type: video. Edit to add/update. Images live at https://simonroberto.github.io/session-finder/data/testimonial_images/ (Tūī photos: Zoho Sites Files /FAM-Media/our-story/). ariaLabel is the accessible name announced for each card by screen readers. Tag styles: teal, muted, orange. Set \"hidden\": true to keep an entry here without showing it on the site.",
+    "description": "FAM testimonials — supports type: quote, type: image and type: video. Edit to add/update. Images live at https://simonroberto.github.io/session-finder/data/testimonial_images/ (Tūī photos: Zoho Sites Files /fam-media/programs/fam-tui/). ariaLabel is the accessible name announced for each card by screen readers. Tag styles: teal, muted, orange. Set \"hidden\": true to keep an entry here without showing it on the site.",
     "videoHelp": "type: video → src = a YouTube link (watch, youtu.be or Shorts), a Vimeo link, or an .mp4 URL. Optional: title, quote, name, meta, duration (e.g. \"1:42\"), poster (image URL; YouTube makes its own if left out), orientation (\"portrait\" for phone-filmed upright video; Shorts are detected automatically), captions (.vtt URL, for .mp4 only — YouTube/Vimeo captions are set on YouTube/Vimeo), transcript (plain text, shown under a 'Read transcript' toggle), tags, featured (shows on the home page), order.",
     "gallery": true,
     "defaultView": "stories",
@@ -318,7 +318,7 @@
     {
       "id": 20,
       "type": "image",
-      "src": "/FAM-Media/our-story/TUI_1.jpg",
+      "src": "/fam-media/programs/fam-tui/TUI_1.jpg",
       "alt": "FAM™Tūī coach guiding a young participant through a cable exercise in the gym",
       "ariaLabel": "FAM™Tūī coach guiding a young participant through a cable exercise in the gym",
       "tags": [
@@ -333,7 +333,7 @@
     {
       "id": 21,
       "type": "image",
-      "src": "/FAM-Media/our-story/TUI_2.jpg",
+      "src": "/fam-media/programs/fam-tui/TUI_2.jpg",
       "alt": "FAM™Tūī coach supporting a participant using a cable machine",
       "ariaLabel": "FAM™Tūī coach supporting a participant using a cable machine",
       "tags": [
@@ -348,7 +348,7 @@
     {
       "id": 22,
       "type": "image",
-      "src": "/FAM-Media/our-story/TUI_3.jpg",
+      "src": "/fam-media/programs/fam-tui/TUI_3.jpg",
       "alt": "FAM™Tūī physio session with a participant seated on the floor reaching overhead",
       "ariaLabel": "FAM™Tūī physio session with a participant seated on the floor reaching overhead",
       "tags": [
@@ -364,8 +364,8 @@
       "id": 23,
       "type": "video",
       "hidden": false,
-      "src": "/FAM-Media/testimonials/FAM_video01.mp4",
-      "poster": "/FAM-Media/testimonials/FAM_video01-poster.jpg",
+      "src": "/fam-media/testimonials/FAM_video01.mp4",
+      "poster": "/fam-media/testimonials/FAM_video01-poster.jpg",
       "orientation": "portrait",
       "duration": "0:14",
       "title": "Example — replace with a real video, then delete \"hidden\"",
