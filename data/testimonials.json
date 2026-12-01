@@ -1,14 +1,37 @@
 {
   "config": {
-    "version": "2.3",
+    "version": "2.4",
     "description": "FAM testimonials — supports type: quote, type: image and type: video. Edit to add/update. Images live at https://simonroberto.github.io/session-finder/data/testimonial_images/ (Tūī photos: Zoho Sites Files /fam-media/programs/fam-tui/). ariaLabel is the accessible name announced for each card by screen readers. Tag styles: teal, muted, orange. Set \"hidden\": true to keep an entry here without showing it on the site.",
     "videoHelp": "type: video → src = a YouTube link (watch, youtu.be or Shorts), a Vimeo link, or an .mp4 URL. Optional: title, quote, name, meta, duration (e.g. \"1:42\"), poster (image URL; YouTube makes its own if left out), orientation (\"portrait\" for phone-filmed upright video; Shorts are detected automatically), captions (.vtt URL, for .mp4 only — YouTube/Vimeo captions are set on YouTube/Vimeo), transcript (plain text, shown under a 'Read transcript' toggle), tags, featured (shows on the home page), order.",
     "gallery": true,
     "defaultView": "stories",
-    "slideshowSeconds": 4, 
-    "slideshow": true
+    "slideshowSeconds": 4,
+    "slideshow": true,
+    "newsHelp": "type: news → date (YYYY-MM-DD), title, summary (2–3 sentences in our own words), optional image + imageAlt (imageFit \"contain\" for logos), source (who published it), link + linkLabel (defaults to \"Read more\"), until (YYYY-MM-DD: hide after this date), tags, featured (newest featured news also shows on the home page). News sorts newest first, above the other stories."
   },
   "testimonials": [
+    {
+      "id": 24,
+      "type": "news",
+      "date": "2026-11-23",
+      "title": "BLENNZ ākonga take on FAM™ at the YMCA in Parnell",
+      "summary": "Students from BLENNZ Auckland North VRC spent a day training with FAM™ at the YMCA in Parnell, trying gym equipment and new activities alongside their peers. BLENNZ says the day built confidence, friendships and a strong sense of belonging.",
+      "source": "BLENNZ",
+      "link": "https://www.blennz.school.nz/whats-on/news/2026/functional-adaptive-movement-programme/",
+      "linkLabel": "Read the BLENNZ article",
+      "image": "https://simonroberto.github.io/session-finder/partner_logos/blennz.png",
+      "imageFit": "contain",
+      "imageAlt": "BLENNZ logo",
+      "ariaLabel": "News: BLENNZ ākonga take on FAM™ at the YMCA in Parnell, 23 November 2026",
+      "tags": [
+        {
+          "label": "Schools",
+          "style": "muted"
+        }
+      ],
+      "featured": true,
+      "order": 0
+    },
     {
       "id": 1,
       "type": "quote",
@@ -367,12 +390,11 @@
       "src": "/fam-media/testimonials/FAM_video01.mp4",
       "poster": "/fam-media/testimonials/FAM_video01-poster.jpg",
       "orientation": "portrait",
-      "duration": "0:14",
+      "duration": "1:30",
       "title": "Example — replace with a real video, then delete \"hidden\"",
       "quote": "Optional short pull-quote from the video.",
       "name": "Speaker name or role",
       "meta": "Programme / venue, Month Year",
-      "duration": "1:30",
       "ariaLabel": "Video story: example",
       "transcript": "Optional full transcript of what is said in the video.",
       "tags": [
