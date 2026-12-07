@@ -1,7 +1,7 @@
 {
   "config": {
-    "version": "2.4",
-    "description": "FAM testimonials — supports type: quote, type: image and type: video. Edit to add/update. Images live at https://simonroberto.github.io/session-finder/data/testimonial_images/ (Tūī photos: Zoho Sites Files /fam-media/programs/fam-tui/). ariaLabel is the accessible name announced for each card by screen readers. Tag styles: teal, muted, orange. Set \"hidden\": true to keep an entry here without showing it on the site.",
+    "version": "2.5",
+    "description": "FAM testimonials — supports type: quote, type: image and type: video. Edit to add/update. Images live at https://simonroberto.github.io/session-finder/data/testimonial_images/ (newer photos: Zoho Sites Files /fam-media/programs/<program>/). ariaLabel is the accessible name announced for each card by screen readers. Tag styles: teal, muted, orange. Set \"hidden\": true to keep an entry here without showing it on the site.",
     "videoHelp": "type: video → src = a YouTube link (watch, youtu.be or Shorts), a Vimeo link, or an .mp4 URL. Optional: title, quote, name, meta, duration (e.g. \"1:42\"), poster (image URL; YouTube makes its own if left out), orientation (\"portrait\" for phone-filmed upright video; Shorts are detected automatically), captions (.vtt URL, for .mp4 only — YouTube/Vimeo captions are set on YouTube/Vimeo), transcript (plain text, shown under a 'Read transcript' toggle), tags, featured (shows on the home page), order.",
     "gallery": true,
     "defaultView": "stories",
@@ -405,6 +405,194 @@
       ],
       "featured": false,
       "order": 23
+    },
+    {
+      "id": 25,
+      "type": "image",
+      "src": "/fam-media/programs/fam-adaptive-fitness/fam-group-photo-gym-01.jpg",
+      "alt": "Big FAM group photo in the gym, athletes and students smiling and waving",
+      "ariaLabel": "Big FAM group photo in the gym, athletes and students smiling and waving",
+      "tags": [
+        {
+          "label": "Participants",
+          "style": "teal"
+        },
+        {
+          "label": "Schools",
+          "style": "muted"
+        }
+      ],
+      "featured": false,
+      "order": 24
+    },
+    {
+      "id": 26,
+      "type": "image",
+      "src": "/fam-media/programs/fam-adaptive-fitness/fam-high-five-halberg-day-01.jpg",
+      "alt": "FAM coach and a young athlete sharing a high five at the gym during a Halberg event day",
+      "ariaLabel": "FAM coach and a young athlete sharing a high five at the gym during a Halberg event day",
+      "tags": [
+        {
+          "label": "Participants",
+          "style": "teal"
+        }
+      ],
+      "featured": false,
+      "order": 25
+    },
+    {
+      "id": 27,
+      "type": "image",
+      "src": "/fam-media/programs/fam-adaptive-fitness/fam-coach-barbell-demo-01.jpg",
+      "alt": "FAM coach demonstrating a barbell lift to a group of athletes seated on the gym floor",
+      "ariaLabel": "FAM coach demonstrating a barbell lift to a group of athletes seated on the gym floor",
+      "tags": [
+        {
+          "label": "Participants",
+          "style": "teal"
+        }
+      ],
+      "featured": false,
+      "order": 26
+    },
+    {
+      "id": 28,
+      "type": "image",
+      "src": "/fam-media/programs/fam-adaptive-fitness/fam-coach-and-athlete-laughing-01.jpg",
+      "alt": "Young athlete laughing with a FAM coach during a floor exercise on gym mats",
+      "ariaLabel": "Young athlete laughing with a FAM coach during a floor exercise on gym mats",
+      "tags": [
+        {
+          "label": "Participants",
+          "style": "teal"
+        }
+      ],
+      "featured": false,
+      "order": 27
+    },
+    {
+      "id": 29,
+      "type": "image",
+      "src": "/fam-media/programs/fam-adaptive-fitness/fam-youre-awesome-sign-01.jpg",
+      "alt": "Chalkboard sign in the FAM gym that reads “You’re awesome”",
+      "ariaLabel": "Chalkboard sign in the FAM gym that reads “You’re awesome”",
+      "tags": [
+        {
+          "label": "Participants",
+          "style": "teal"
+        }
+      ],
+      "featured": false,
+      "order": 28
+    },
+    {
+      "id": 30,
+      "type": "image",
+      "src": "/fam-media/programs/fam-tui/fam-tui-coach-and-child-01.jpg",
+      "alt": "FAM™Tūī coaches kneeling with a young child seated on a low bench, getting ready for a battle-rope activity",
+      "ariaLabel": "FAM™Tūī coaches kneeling with a young child seated on a low bench, getting ready for a battle-rope activity",
+      "tags": [
+        {
+          "label": "FAM™Tūī Program",
+          "style": "orange"
+        }
+      ],
+      "featured": false,
+      "order": 29
+    },
+    {
+      "id": 31,
+      "type": "image",
+      "src": "/fam-media/programs/fam-tui/fam-tui-balance-step-01.jpg",
+      "alt": "Young FAM™Tūī participant standing tall with arms out, with two coaches cheering him on",
+      "ariaLabel": "Young FAM™Tūī participant standing tall with arms out, with two coaches cheering him on",
+      "tags": [
+        {
+          "label": "FAM™Tūī Program",
+          "style": "orange"
+        }
+      ],
+      "featured": false,
+      "order": 30
+    },
+    {
+      "id": 32,
+      "type": "image",
+      "src": "/fam-media/programs/fam-tui/fam-tui-balance-step-02.jpg",
+      "alt": "Young FAM™Tūī participant stepping forward in swim fins during a balance game, coaches smiling beside him",
+      "ariaLabel": "Young FAM™Tūī participant stepping forward in swim fins during a balance game, coaches smiling beside him",
+      "tags": [
+        {
+          "label": "FAM™Tūī Program",
+          "style": "orange"
+        }
+      ],
+      "featured": false,
+      "order": 31
+    },
+    {
+      "id": 33,
+      "type": "image",
+      "src": "/fam-media/programs/fam-tui/fam-tui-rope-pull-01.jpg",
+      "alt": "Young FAM™Tūī participant standing on a box and pulling on a rope, with coaches watching",
+      "ariaLabel": "Young FAM™Tūī participant standing on a box and pulling on a rope, with coaches watching",
+      "tags": [
+        {
+          "label": "FAM™Tūī Program",
+          "style": "orange"
+        }
+      ],
+      "featured": false,
+      "order": 32
+    },
+    {
+      "id": 34,
+      "type": "image",
+      "src": "/fam-media/programs/fam-tui/fam-tui-kneeling-reach-01.jpg",
+      "alt": "Young FAM™Tūī participant kneeling on a mat and reaching forward, smiling with a FAM™Tūī coach",
+      "ariaLabel": "Young FAM™Tūī participant kneeling on a mat and reaching forward, smiling with a FAM™Tūī coach",
+      "tags": [
+        {
+          "label": "FAM™Tūī Program",
+          "style": "orange"
+        }
+      ],
+      "featured": false,
+      "order": 33
+    },
+    {
+      "id": 35,
+      "type": "image",
+      "src": "/fam-media/programs/fam-tui/fam-tui-walking-practice-01.jpg",
+      "alt": "FAM™Tūī coaches supporting a participant with walking practice between parallel bars",
+      "ariaLabel": "FAM™Tūī coaches supporting a participant with walking practice between parallel bars",
+      "tags": [
+        {
+          "label": "FAM™Tūī Program",
+          "style": "orange"
+        }
+      ],
+      "featured": false,
+      "order": 34
+    },
+    {
+      "id": 36,
+      "type": "news",
+      "date": "2026-12-03",
+      "title": "Sport NZ: more inclusive opportunities for disabled young people",
+      "summary": "New Sport NZ research finds disabled young people want to be more active, but too often miss out on chances to take part. Its guidance and three-part video series show how clubs, schools and coaches can remove barriers and make activity work for everyone, which is what FAM™ does every week.",
+      "source": "Sport NZ | Ihi Aotearoa",
+      "link": "https://sportnz.org.nz/resources/more-inclusive-opportunities-for-disabled-young-people/",
+      "linkLabel": "Read the Sport NZ resource",
+      "ariaLabel": "News: Sport NZ resource on more inclusive opportunities for disabled young people, 3 December 2026",
+      "tags": [
+        {
+          "label": "Resources",
+          "style": "muted"
+        }
+      ],
+      "featured": false,
+      "order": 0
     }
   ]
 }
