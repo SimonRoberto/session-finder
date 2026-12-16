@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-15",
+  "updated": "2026-12-16",
   "config": {
     "repoBaseUrl": "https://simonroberto.github.io/session-finder",
     "photosPath": "/photos"
@@ -42,10 +42,8 @@
         "diogo-freire",
         "karla-granville",
         "yuan-pu",
-        "renee-thornley",
         "connor-dann",
         "naomi-render",
-        "kate-maloney",
         "awat-kakai",
         "samantha-glenny",
         "ollie-smith",
@@ -116,19 +114,6 @@
       "bioUrl": "https://www.hopeinmotionpaedstherapy.com"
     },
     {
-      "name": "Renee Thornley",
-      "role": "FAM™ Coach",
-      "email": "renee@functionaladaptivemovement.com",
-      "photo": "renee-thornley.jpg",
-      "bio": "Kia Ora, My name is Renee, and I've recently completed my Bachelor of Sport and Recreation, minoring in Sports Science. In 2024, I was fortunate to complete a year-long placement with FAM™, where I found my passion for the adaptive fitness industry. Since finishing my degree, I've returned to the \"naughty north\" (Whangarei), where I grew up, to lead FAM™'s Whangarei location. I'm excited to use my knowledge to create inclusive, fun, and effective fitness environments that empower individuals of all abilities to move, grow, and thrive. My goal is to build a welcoming community where everyone feels supported and celebrated on their journey. When I'm not coaching, you'll find me exploring the Northland outdoors, walking my dog, hanging out with my family and friends, or attending one of many concerts.",
-      "location": "Auckland",
-      "sortOrder": 4,
-      "id": "renee-thornley",
-      "programOrder": {
-        "fam-program": 6
-      }
-    },
-    {
       "name": "Naomi Render",
       "role": "FAM™ Coach",
       "email": "naomi@functionaladaptivemovement.com",
@@ -165,19 +150,6 @@
       "id": "yuan-pu",
       "programOrder": {
         "fam-program": 5
-      }
-    },
-    {
-      "name": "Kate Maloney",
-      "role": "FAM™ Coach",
-      "email": "kate@functionaladaptivemovement.com",
-      "photo": "kate-maloney.jpg",
-      "bio": "Kia Ora, m y name is Kate, and I am a BSc (physiology) graduate, starting my Master of Physiotherapy Practice in 2025. Between my undergraduate studies and before beginning my master's, I have been working in the private residence of a young girl with cerebral palsy as one of her support workers. This is how I got introduced to the absolutely incredible community that is FAM™. My experience as a support worker has been invaluable in recognising the ability in disability. I am a massive advocate for inclusivity and creating a safe space where the people I work with feel valued and understood. This is something that I immediately noticed with the team at FAM™, and I aim to bring this level of positivity and encouragement to everyone. On the rare occasion you find me not coaching or studying, you'll either find me outside at the beach, running, or sitting with my head in a book! I'm super excited to bring my expertise and enthusiasm to this role where not only physical fitness goals can be fulfilled but where there's a space to have a good laugh and leave with a smile on all of our faces.",
-      "location": "Auckland",
-      "sortOrder": 8,
-      "id": "kate-maloney",
-      "programOrder": {
-        "fam-program": 9
       }
     },
     {
